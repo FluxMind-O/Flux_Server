@@ -8,9 +8,9 @@
 #include <string>
 #include <unordered_map>
 
-#include "IO.h"
-#include "SqlConnPool.h"
-#include "Thread.h"
+#include "io.h"
+#include "sqlconnPool.h"
+#include "thread.h"
 
 struct DB_config {
     std::string host;      //数据库地址

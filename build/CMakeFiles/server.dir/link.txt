@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/server.dir/src/Main.cpp.o CMakeFiles/server.dir/src/Server.cpp.o CMakeFiles/server.dir/src/IO.cpp.o CMakeFiles/server.dir/src/Thread.cpp.o CMakeFiles/server.dir/src/SqlConnPool.cpp.o -o server  -L/usr/lib/x86_64-linux-gnu -lmysqlclient -lz -lzstd -lssl -lcrypto -lresolv -lm 

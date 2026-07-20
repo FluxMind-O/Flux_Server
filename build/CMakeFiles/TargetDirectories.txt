@@ -1,3 +1,0 @@
-/home/onemind/Ultimate_t/build/CMakeFiles/server.dir
-/home/onemind/Ultimate_t/build/CMakeFiles/edit_cache.dir
-/home/onemind/Ultimate_t/build/CMakeFiles/rebuild_cache.dir

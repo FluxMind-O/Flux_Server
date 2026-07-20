@@ -1,4 +1,4 @@
-#include "Thread.h"
+#include "thread.h"
 
 ThreadPool::ThreadPool(size_t threads) {
     for (size_t i = 0; i < threads; i++) {

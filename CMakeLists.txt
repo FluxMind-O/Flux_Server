@@ -28,11 +28,11 @@ separate_arguments(MYSQL_CFLAGS_LIST UNIX_COMMAND "${MYSQL_CFLAGS}")
 separate_arguments(MYSQL_LIBS_LIST UNIX_COMMAND "${MYSQL_LIBS}")
 
 add_executable(server
-    src/Main.cpp
-    src/Server.cpp
-    src/IO.cpp
-    src/Thread.cpp
-    src/SqlConnPool.cpp
+    src/main.cpp
+    src/server.cpp
+    src/io.cpp
+    src/thread.cpp
+    src/sqlconnPool.cpp
 )
 
 target_include_directories(server PRIVATE include)
